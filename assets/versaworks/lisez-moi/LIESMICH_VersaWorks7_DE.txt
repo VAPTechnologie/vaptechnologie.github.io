@@ -1,0 +1,53 @@
+﻿CorelDRAW → VersaWorks 7 — LIESMICH (Version 1.5.2)
+VAP Technologie — https://vaptechnologie.fr
+
+Die Schaltfläche VW exportiert Ihre Arbeit als PDF und legt sie in der gewählten VersaWorks-Warteschlange ab. Die Schaltfläche selbst startet weder Druck noch Schnitt.
+
+GETESTET MIT
+Windows 11, CorelDRAW Technical Suite 2026 (27.2), VersaWorks 7.8.1. Andere Versionen sind nicht validiert.
+
+DOWNLOAD PRÜFEN
+Das Installationsprogramm ist nicht signiert: Windows kann eine Warnung anzeigen. Schalten Sie Ihre Schutzfunktionen nicht ab. Im Zweifel nicht ausführen.
+Datei: VAP_Technologie_VersaWorks7_v1.5.2.exe
+In PowerShell, im Download-Ordner:
+  Get-FileHash .\VAP_Technologie_VersaWorks7_v1.5.2.exe -Algorithm SHA256
+Erwarteter Hashwert:
+  50a18c7e26419cb96d65b51ba8e5d857829507ac7ec56c69c5a34ceb9059f144
+
+INSTALLIEREN
+1. CorelDRAW schließen.
+2. Installationsprogramm starten und Sprache wählen.
+3. Der aktive Arbeitsbereich wird erkannt; mit „Auswählen…“ kann ein anderer gewählt werden.
+4. Auf „Installieren“ klicken und auf „Installation erfolgreich“ warten.
+5. CorelDRAW öffnen: Die Schaltfläche VW befindet sich in der Symbolleiste VAP Technologie.
+
+AUFTRAG SENDEN
+VOR DEM ERSTEN SENDEN: Je nach Einstellung kann eine Warteschlange eine Datei sofort beim Eintreffen verarbeiten. Wählen Sie für Tests eine Warteschlange ohne automatische Aktion (kein RIP, kein Druck, kein Schnitt).
+1. Dokument öffnen und auf VW klicken.
+2. „Aktive Seite“ oder „Zugeschnittene Auswahl“ wählen (Objekte vor dem Klick auswählen; diese Option ersetzt den Inhalt der Zwischenablage).
+3. Roland-Drucker und Warteschlange wählen, dann „Auswählen“. „Abbrechen“ sendet nichts.
+4. Vor dem Drucken oder Schneiden in VersaWorks prüfen, ob der Auftrag in der richtigen Warteschlange angekommen ist. CorelDRAW zeigt keine Bestätigung an.
+
+WARTESCHLANGEN
+Das Fenster bietet die in VersaWorks geöffneten Warteschlangen an; „Alle Warteschlangen anzeigen“ zeigt alle.
+VersaWorks speichert die geöffneten Warteschlangen beim Beenden: Nach dem Hinzufügen oder Entfernen einer Warteschlange VersaWorks schließen und erneut auf VW klicken. Keine entfernte Warteschlange wählen.
+
+SONDERFARBEN
+Der Export ist so eingestellt, dass sie ohne Konvertierung erhalten bleiben. Dies wurde in der endgültigen Version 1.5.2 nicht erneut geprüft: Vor jeder Produktion in VersaWorks kontrollieren.
+
+AKTUALISIEREN
+CorelDRAW schließen, neues Installationsprogramm starten und auf „Installieren“ klicken, auch wenn das Fenster „Installiert“ anzeigt.
+- Erkanntes älteres VAP-Makro: wird gesichert und ersetzt („Aktualisierung abgeschlossen“).
+- Anderes, unbekanntes Makro: wird beibehalten („Achtung: ein anderes Makro wurde beibehalten“) und NICHT aktualisiert. CorelDRAW schließen, diese Datei sichern, ihre Herkunft prüfen und erst dann umbenennen und die Installation erneut ausführen.
+
+DEINSTALLIEREN (ENTFERNT DIE SCHALTFLÄCHE)
+CorelDRAW schließen, Installationsprogramm starten, auf „Deinstallieren“ klicken. Das Makro wird nicht gelöscht; Symbolleiste und andere Schaltflächen bleiben.
+
+EINSCHRÄNKUNGEN
+RIP-Verarbeitung, Druck und Schnitt sind nicht validiert. Die Deinstallation wurde beim letzten Test nicht erneut auf einem echten Rechner geprüft. Ein VersaWorks-Update kann die Anzeige der geöffneten Warteschlangen ändern.
+
+HILFE
+Link „Vorschlag / Fehler“ im Installationsprogramm oder vapfrenchtec@gmail.com.
+
+LIZENZ
+© 2026 VAP Technologie. Kostenlose Software ohne Gewährleistung. Private und berufliche Nutzung frei. Änderung und Weitergabe ohne schriftliche Zustimmung untersagt. Nicht mit Corel oder Roland DG verbunden; CorelDRAW und VersaWorks gehören ihren jeweiligen Inhabern.

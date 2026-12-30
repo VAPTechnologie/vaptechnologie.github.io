@@ -1,0 +1,53 @@
+﻿CorelDRAW → VersaWorks 7 — LEESMIJ (versie 1.5.2)
+VAP Technologie — https://vaptechnologie.fr
+
+De knop VW exporteert uw werk als PDF en plaatst het in de gekozen VersaWorks-wachtrij. De knop zelf start geen afdruk of snede.
+
+GETEST MET
+Windows 11, CorelDRAW Technical Suite 2026 (27.2), VersaWorks 7.8.1. Andere versies zijn niet gevalideerd.
+
+DOWNLOAD CONTROLEREN
+Het installatieprogramma is niet ondertekend: Windows kan een waarschuwing tonen. Schakel uw beveiliging niet uit. Voer het bij twijfel niet uit.
+Bestand: VAP_Technologie_VersaWorks7_v1.5.2.exe
+In PowerShell, vanuit uw downloadmap:
+  Get-FileHash .\VAP_Technologie_VersaWorks7_v1.5.2.exe -Algorithm SHA256
+Verwachte hashwaarde:
+  50a18c7e26419cb96d65b51ba8e5d857829507ac7ec56c69c5a34ceb9059f144
+
+INSTALLEREN
+1. Sluit CorelDRAW.
+2. Start het installatieprogramma en kies uw taal.
+3. De actieve werkruimte wordt herkend; met „Kiezen…” kiest u een andere.
+4. Klik op „Installeren” en wacht op „Installatie geslaagd”.
+5. Open CorelDRAW: de knop VW staat op de werkbalk VAP Technologie.
+
+EEN OPDRACHT VERZENDEN
+VOOR DE EERSTE VERZENDING: afhankelijk van de instellingen kan een wachtrij een bestand meteen bij aankomst verwerken. Kies voor tests een wachtrij zonder automatische actie (geen RIP, geen afdruk, geen snede).
+1. Open uw document en klik op VW.
+2. Kies „Actieve pagina” of „Bijgesneden selectie” (selecteer de objecten vóór de klik; deze optie vervangt de inhoud van het klembord).
+3. Kies de Roland-printer en de wachtrij, daarna „Kiezen”. „Annuleren” verzendt niets.
+4. Controleer in VersaWorks dat de opdracht in de juiste wachtrij is aangekomen voordat u afdrukt of snijdt. CorelDRAW toont geen bevestiging.
+
+WACHTRIJEN
+Het venster biedt de in VersaWorks geopende wachtrijen aan; „Alle wachtrijen tonen” toont ze allemaal.
+VersaWorks bewaart de geopende wachtrijen bij het afsluiten: sluit VersaWorks na het toevoegen of verwijderen van een wachtrij en klik opnieuw op VW. Kies geen verwijderde wachtrij.
+
+STEUNKLEUREN
+De export is ingesteld om ze zonder conversie te behouden. Dit is niet opnieuw gecontroleerd in de definitieve versie 1.5.2: controleer ze in VersaWorks vóór productie.
+
+BIJWERKEN
+Sluit CorelDRAW, start het nieuwe installatieprogramma en klik op „Installeren”, ook als het venster „Geïnstalleerd” vermeldt.
+- Herkende oudere VAP-macro: wordt bewaard als back-up en vervangen („Bijgewerkt”).
+- Andere, onbekende macro: wordt behouden („Let op: een andere macro is behouden”) en NIET bijgewerkt. Sluit CorelDRAW, maak een back-up van dat bestand, controleer de herkomst en hernoem het pas daarna; voer de installatie opnieuw uit.
+
+VERWIJDEREN (VERWIJDERT DE KNOP)
+Sluit CorelDRAW, start het installatieprogramma, klik op „Verwijderen”. De macro wordt niet gewist; de werkbalk en andere knoppen blijven.
+
+BEPERKINGEN
+RIP-verwerking, afdrukken en snijden zijn niet gevalideerd. Het verwijderen is bij de laatste test niet opnieuw op een echte computer getest. Een update van VersaWorks kan de weergave van geopende wachtrijen veranderen.
+
+HULP
+De link „Suggestie / bug” in het installatieprogramma, of vapfrenchtec@gmail.com.
+
+LICENTIE
+© 2026 VAP Technologie. Gratis software, zonder garantie. Vrij voor persoonlijk en professioneel gebruik. Wijzigen en herdistribueren zonder schriftelijke toestemming is niet toegestaan. Niet verbonden met Corel of Roland DG; CorelDRAW en VersaWorks zijn eigendom van hun respectieve eigenaren.

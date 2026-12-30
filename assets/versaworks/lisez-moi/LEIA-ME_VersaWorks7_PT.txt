@@ -1,0 +1,53 @@
+﻿CorelDRAW → VersaWorks 7 — LEIA-ME (versão 1.5.2)
+VAP Technologie — https://vaptechnologie.fr
+
+O botão VW exporta o seu trabalho em PDF e coloca-o na fila do VersaWorks escolhida. O botão não inicia por si próprio qualquer impressão ou corte.
+
+TESTADO COM
+Windows 11, CorelDRAW Technical Suite 2026 (27.2), VersaWorks 7.8.1. As outras versões não estão validadas.
+
+VERIFICAR A TRANSFERÊNCIA
+O instalador não está assinado: o Windows pode mostrar um aviso. Não desative as suas proteções. Em caso de dúvida, não o execute.
+Ficheiro: VAP_Technologie_VersaWorks7_v1.5.2.exe
+No PowerShell, a partir da pasta de transferências:
+  Get-FileHash .\VAP_Technologie_VersaWorks7_v1.5.2.exe -Algorithm SHA256
+Impressão digital esperada:
+  50a18c7e26419cb96d65b51ba8e5d857829507ac7ec56c69c5a34ceb9059f144
+
+INSTALAR
+1. Feche o CorelDRAW.
+2. Execute o instalador e escolha o idioma.
+3. O espaço de trabalho ativo é detetado; «Escolher…» permite escolher outro.
+4. Clique em «Instalar» e aguarde «Instalação bem-sucedida».
+5. Abra o CorelDRAW: o botão VW está na barra VAP Technologie.
+
+ENVIAR UM TRABALHO
+ANTES DO PRIMEIRO ENVIO: consoante as definições, uma fila pode processar um ficheiro assim que chega. Para os seus testes, escolha uma fila sem ação automática (sem RIP, impressão nem corte).
+1. Abra o documento e clique em VW.
+2. Escolha «Página ativa» ou «Seleção recortada» (selecione os objetos antes de clicar; esta opção substitui o conteúdo da área de transferência).
+3. Escolha a impressora Roland e a fila, depois «Escolher». «Cancelar» não envia nada.
+4. Verifique no VersaWorks que o trabalho chegou à fila certa antes de imprimir ou cortar. O CorelDRAW não mostra confirmação.
+
+FILAS
+A janela propõe as filas abertas no VersaWorks; «Mostrar todas as filas» mostra-as todas.
+O VersaWorks grava as filas abertas ao fechar: depois de adicionar ou eliminar uma fila, feche o VersaWorks e clique novamente em VW. Não escolha uma fila eliminada.
+
+CORES DIRETAS
+A exportação está definida para as conservar sem conversão. Este ponto não foi novamente verificado na versão 1.5.2 final: confirme no VersaWorks antes de qualquer produção.
+
+ATUALIZAR
+Feche o CorelDRAW, execute o novo instalador e clique em «Instalar», mesmo que a janela indique «Instalado».
+- Macro VAP anterior reconhecida: é guardada uma cópia e substituída («Atualização efetuada»).
+- Macro diferente e desconhecida: é mantida («Atenção: foi mantida outra macro») e NÃO é atualizada. Feche o CorelDRAW, faça uma cópia desse ficheiro, verifique a origem e só depois mude-lhe o nome e repita a instalação.
+
+DESINSTALAR (REMOVE O BOTÃO)
+Feche o CorelDRAW, execute o instalador, clique em «Desinstalar». A macro não é eliminada; a barra e os outros botões mantêm-se.
+
+LIMITES
+O processamento RIP, a impressão e o corte não estão validados. A desinstalação não foi novamente testada num computador real no último ensaio. Uma atualização do VersaWorks pode alterar a apresentação das filas abertas.
+
+AJUDA
+Ligação «Sugestão / erro» do instalador, ou vapfrenchtec@gmail.com.
+
+LICENÇA
+© 2026 VAP Technologie. Software gratuito, sem garantia. Utilização pessoal e profissional livre. Proibida a modificação e redistribuição sem autorização escrita. Sem afiliação à Corel ou à Roland DG; CorelDRAW e VersaWorks pertencem aos respetivos proprietários.
