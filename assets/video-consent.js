@@ -26,4 +26,37 @@
       if (notice) { notice.setAttribute("aria-live", "polite"); notice.textContent = box.getAttribute("data-loaded") || ""; }
     });
   });
+
+  /* Section repliable : replier retire le lecteur (arrêt de la lecture, consentement à redonner). */
+  Array.prototype.forEach.call(document.querySelectorAll("details.video-disclosure"), function (panel) {
+    var players = Array.prototype.map.call(panel.querySelectorAll(".video-box"), function (box) {
+      var frame = box.querySelector(".video-frame");
+      var notice = box.querySelector(".video-notice");
+      return { box: box, frame: frame, notice: notice,
+        frameNodes: Array.prototype.slice.call(frame.childNodes),
+        noticeNodes: notice ? Array.prototype.slice.call(notice.childNodes) : [] };
+    });
+    panel.addEventListener("toggle", function () {
+      if (panel.open) { return; }
+      players.forEach(function (p) {
+        if (!p.frame.querySelector("iframe")) { return; }
+        p.frame.textContent = "";
+        p.frameNodes.forEach(function (n) { p.frame.appendChild(n); });
+        if (p.notice) {
+          p.notice.textContent = "";
+          p.noticeNodes.forEach(function (n) { p.notice.appendChild(n); });
+        }
+      });
+    });
+    /* Un lien vers #video ouvre la section. */
+    function openFromHash() {
+      var section = panel.closest("section");
+      if (section && section.id && window.location.hash === "#" + section.id) {
+        panel.open = true;
+        section.scrollIntoView();
+      }
+    }
+    window.addEventListener("hashchange", openFromHash);
+    openFromHash();
+  });
 })();
