@@ -83,3 +83,4 @@ html{scroll-padding-top:110px}.contact-address{overflow-wrap:anywhere;color:var(
 .ext-legal{font-size:12px;color:#8fa6bd;margin:14px 0 0}
 @media(max-width:850px){.ext-main{grid-template-columns:1fr;gap:18px;padding:22px}.ext-main .ext-icon{width:80px;height:80px}.ext-duo{grid-template-columns:1fr}.ext-get .btn{width:100%}.ext-card .btn{width:100%}}
 .catalogue{padding-top:20px}#logiciels,#software{scroll-margin-top:80px}
+@media(min-width:851px){:is(#logiciels-dispo,#software-dispo) .cards{grid-template-columns:1fr}:is(#logiciels-dispo,#software-dispo) .card{flex-direction:row;align-items:center}:is(#logiciels-dispo,#software-dispo) .cardart{width:320px;flex:none}:is(#logiciels-dispo,#software-dispo) .cardbody{padding:22px 30px;align-items:flex-start}:is(#logiciels-dispo,#software-dispo) .cardbody p{max-width:620px}:is(#logiciels-dispo,#software-dispo) .cardbody .btn{margin-top:6px}}
