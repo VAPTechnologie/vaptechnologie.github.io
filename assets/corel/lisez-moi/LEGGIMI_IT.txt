@@ -1,0 +1,44 @@
+﻿Pulsanti VAP Technologie per CorelDRAW — CutStudio e VersaWorks 7
+VAP Technologie — https://vaptechnologie.fr/en/
+
+CutStudio 1.1.2: apre Roland CutStudio da CorelDRAW.
+VersaWorks 7 1.6.2: esporta in PDF e lo deposita nella coda VersaWorks scelta.
+Gestore 0.6.3: aggiunge o rimuove i due pulsanti da un'unica finestra.
+Nessun pulsante avvia da sé stampa o taglio.
+
+REQUISITI
+CorelDRAW (la barra non compare in Corel DESIGNER). Per CutStudio: Roland CutStudio con il modulo per CorelDRAW. Per VersaWorks: VersaWorks 7 con almeno una stampante Roland configurata.
+
+PROVATO CON (un solo computer)
+Windows 11 Pro, CorelDRAW Technical Suite 2026 (27.2.0.135), Roland CutStudio 3.14.0, Roland VersaWorks 7.8.1. Le altre versioni non sono convalidate.
+
+FILE NON FIRMATI
+I programmi non sono firmati: Windows può mostrare un avviso. Non disattivare le protezioni. Confrontare l'impronta SHA-256; se è diversa o in caso di dubbio, non eseguire il file.
+  Get-FileHash .\VAP_Technologie_*.exe -Algorithm SHA256
+54f020f1cba0bd2991bf239071daa80f353aeee2b42c14afd402ff722d783c7e  VAP_Technologie_CutStudio_v1.1.2.exe  (v1.1.2)
+e34f1705ef0860ef1692a7499acc88677d8688740e0ba6dff4be5b8b3e163b5e  VAP_Technologie_VersaWorks7_v1.6.2.exe  (v1.6.2)
+ff3e185e29b43eb88ce2b83fc8f13c2e0ddfb98b9cf6c8351848353ad6e216ee  VAP_Technologie_Gestionnaire_v0.6.3.exe  (v0.6.3)
+
+INSTALLARE
+1. Chiudere CorelDRAW.
+2. Avviare il programma desiderato e scegliere la lingua.
+3. Fare clic su «Installa» e attendere il messaggio di riuscita.
+4. Aprire CorelDRAW: il pulsante è nella barra VAP Technologie.
+
+PRIMA DEL PRIMO INVIO A VERSAWORKS
+Secondo le impostazioni, una coda può elaborare un file appena arriva. Provare con una coda senza azioni automatiche (niente RIP, stampa o taglio).
+
+TORNARE INDIETRO
+1. Rimuovere un pulsante: chiudere CorelDRAW, poi «Disinstalla». La macro e gli altri pulsanti restano.
+2. Gestore: scheda delle installazioni, «Ripristina…» sul backup desiderato.
+3. A mano: con CorelDRAW chiuso, aprire %APPDATA%\VAP Technologie\Installateur\Sauvegardes; il file manifeste.txt di un backup indica dove rimettere ogni copia.
+
+LIMITI
+Elaborazione RIP, stampa e taglio non sono convalidati. «Selezione ritagliata» non è stata riprovata con la 1.6.2. VersaWorks 7.8.4 non è stato provato.
+
+AIUTO
+vapfrenchtec@gmail.com
+
+LICENZA
+© 2026 VAP Technologie. Software gratuito, fornito senza garanzia. Uso personale e professionale libero. Vietate modifica e ridistribuzione senza consenso scritto.
+CorelDRAW è un marchio o marchio registrato di Corel Corporation e/o delle sue controllate in Canada, Stati Uniti e/o altri Paesi. VersaWorks e CutStudio sono marchi di Roland DG Corporation. VAP Technologie è un progetto indipendente, non affiliato, approvato o sponsorizzato da Corel o Roland DG. Gli altri marchi appartengono ai rispettivi proprietari.

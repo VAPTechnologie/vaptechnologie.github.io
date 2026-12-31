@@ -66,3 +66,19 @@ html{scroll-padding-top:110px}.contact-address{overflow-wrap:anywhere;color:var(
 .video-disclosure[open]>summary{margin-bottom:28px}
 .video-item+.video-item{margin-top:40px}
 @media(max-width:520px){.video-disclosure>summary{font-size:16px;padding:14px 16px;gap:10px}}
+
+.ext-main{display:grid;grid-template-columns:auto 1fr minmax(280px,360px);gap:28px;align-items:center;padding:30px;border:2px solid var(--blue);border-radius:16px;background:linear-gradient(135deg,#10375d,#08192b);box-shadow:0 0 40px #0878f933}
+.ext-main h3{font-size:26px}.ext-main .ext-icon{width:112px;height:112px}
+.ext-icon{width:64px;height:64px;border-radius:12px}
+.ext-get{display:flex;flex-direction:column;gap:12px;min-width:0}.ext-get .btn{font-size:17px;padding:15px 18px}
+.ext-sub{margin:38px 0 16px}.ext-sub h3{margin:0}
+.ext-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.ext-card{display:flex;flex-direction:column;gap:12px;padding:24px;border:1px solid var(--line);border-radius:13px;background:linear-gradient(155deg,#102b48,#08192b);min-width:0}
+.ext-head{display:flex;gap:16px;align-items:center}.ext-head h3{margin:0}.ext-head .pill{margin:0 0 6px}
+.ext-card p,.ext-main p{margin:0;color:#c4d6e5;font-size:14px}
+.ext-card .btn{margin-top:auto}
+.ext-links{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:#8fd6ff;text-decoration:underline}
+.ext-sha{font:12px/1.5 ui-monospace,Consolas,monospace;color:#a7b9cd;overflow-wrap:anywhere}
+.ext-warn{margin-top:22px;padding:16px 20px;border:1px solid #c77c32;border-radius:10px;background:#a854141a;font-size:14px}
+.ext-legal{font-size:12px;color:#8fa6bd;margin:14px 0 0}
+@media(max-width:850px){.ext-main{grid-template-columns:1fr;gap:18px;padding:22px}.ext-main .ext-icon{width:80px;height:80px}.ext-duo{grid-template-columns:1fr}.ext-get .btn{width:100%}.ext-card .btn{width:100%}}
